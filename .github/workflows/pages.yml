@@ -1,0 +1,40 @@
+# GitHub Pages 자동 올리기: main에 파일이 바뀌면 node build_site.js로 dist를 만들어 올립니다.
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 홈페이지 만들기 (dist)
+        run: node build_site.js
+        env:
+          # 공개 주소. 회사 도메인으로 옮기면 이 줄만 바꾸면 됩니다.
+          SITE_URL: https://jk02633-glitch.github.io/AI2-dhc2
+      - name: .nojekyll
+        run: touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
