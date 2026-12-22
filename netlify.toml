@@ -4,4 +4,6 @@
   publish = "dist"
 
 [build.environment]
+  # 공개 주소(구글 서치 콘솔에 등록한 주소). 회사 도메인으로 옮기면 이 줄만 바꾸세요.
+  SITE_URL = "https://ai2-dhc2.netlify.app"
   NODE_VERSION = "20"
