@@ -1,0 +1,8 @@
+# 사이트 주소가 바뀌면 아래 Sitemap 주소도 함께 바꿔 주세요
+# (build_site.js로 만든 dist 폴더에서는 build_site.js 맨 위 주소로 자동으로 바뀝니다)
+User-agent: *
+Allow: /
+# 글쓰기 관리자 화면(admin)은 검색에 나오지 않게 합니다
+Disallow: /admin/
+
+Sitemap: https://www.dh-c.co.kr/sitemap.xml

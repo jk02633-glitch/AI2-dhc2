@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 사이트 주소: 새 홈페이지 주소가 정해지면 https://www.dh-c.co.kr 부분을 바꿔 주세요 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.dh-c.co.kr/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.dh-c.co.kr/products.html</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dh-c.co.kr/thermal-filler.html</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dh-c.co.kr/battery-separator.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dh-c.co.kr/electronic-materials.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dh-c.co.kr/refractory.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.dh-c.co.kr/abrasive.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.dh-c.co.kr/about.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.dh-c.co.kr/technology.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.dh-c.co.kr/faq.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dh-c.co.kr/gallery.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.dh-c.co.kr/contact.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.dh-c.co.kr/en.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+</urlset>

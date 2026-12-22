@@ -1,0 +1,35 @@
+# 대한세라믹스 '소식' 글쓰기 화면 설정 (Sveltia CMS)
+# ------------------------------------------------------------
+# [3회차에서 채울 곳] GitHub 저장소를 만든 뒤 아래 repo 줄을
+#   repo: 내GitHub아이디/저장소이름   모양으로 바꿔 주세요.
+#   예) repo: myid/daehan-homepage
+# 그 전에는 글쓰기 화면에 로그인되지 않는 것이 정상입니다.
+backend:
+  name: github
+  repo: jk02633-glitch/AI2-dhc2
+  branch: main
+
+# 글에 올린 사진이 저장되는 곳 (images/uploads 폴더)
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: 소식
+    label_singular: 소식 글
+    description: 여기서 쓴 글은 발행하면 홈페이지 '소식' 메뉴에 새 페이지로 올라갑니다.
+    folder: content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}"
+    sortable_fields: [date, title, category]
+    fields:
+      - { label: 제목, name: title, widget: string }
+      - { label: 작성일, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: 분류, name: category, widget: select, options: [소식, 안내, 정보, 후기], default: 소식 }
+      - { label: 요약, name: summary, widget: text, hint: "목록 카드와 검색 결과에 보이는 한두 문장 (80자 안팎)" }
+      - { label: 대표이미지, name: image, widget: image, required: false, hint: "없으면 비워 두세요. 홈페이지 색으로 만든 빈 자리 틀이 대신 보입니다." }
+      - { label: 임시저장, name: draft, widget: boolean, default: false, required: false, hint: "체크하면 홈페이지에 보이지 않습니다. 다 쓴 뒤 체크를 풀고 발행하세요." }
+      - { label: 본문, name: body, widget: markdown }
