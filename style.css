@@ -585,12 +585,23 @@ body.home-night:not(.nav-open) .site-header:not(.is-scrolled) .nav-toggle span {
 .info-list a { border-bottom: 1px solid var(--line-strong); }
 
 /* ---------- 대표 소개 ---------- */
-.ceo { display: grid; grid-template-columns: 280px 1fr; gap: 64px; align-items: center; }
-.ceo .ph { aspect-ratio: 3 / 4; }
+.ceo { display: grid; grid-template-columns: 200px 1fr; gap: 64px; align-items: start; }
+.ceo .ph { width: 154px; aspect-ratio: 154 / 186; margin: 0 auto; border-radius: 8px; }
 .ceo .ph img { object-position: 50% 20%; }
 @media (max-width: 860px) {
   .ceo { grid-template-columns: 1fr; gap: 32px; }
-  .ceo .ph { max-width: 240px; }
+}
+.greet { display: grid; grid-template-columns: 200px 1fr; gap: 64px; align-items: start; }
+.greet-photo { margin: 0; text-align: center; }
+.greet-photo img { width: 154px; height: auto; border-radius: 8px; box-shadow: var(--shadow); display: block; margin: 0 auto 16px; }
+.greet-photo figcaption { font-size: 15px; color: var(--muted, #666); line-height: 1.5; }
+.greet-photo figcaption strong { display: block; font-size: 20px; color: inherit; color: var(--ink, #111); }
+.greet-body h2 { margin-bottom: 24px; }
+.greet-body p { margin: 0 0 16px; line-height: 1.85; }
+.greet-sign { text-align: right; margin-top: 28px !important; }
+.greet-sign strong { font-size: 20px; margin-left: 8px; }
+@media (max-width: 860px) {
+  .greet { grid-template-columns: 1fr; gap: 28px; }
 }
 .map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 4 / 3; background: var(--soft); }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; }
